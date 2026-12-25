@@ -29,4 +29,4 @@ Uygulama, girilen verileri dosyada saklar ve program her açıldığında kayıt
 
 ## Geliştirici
 
-Yiğit Arda Kıdıman / kdmn0
+Yiğit Arda Kıdıman / yigitardakidiman

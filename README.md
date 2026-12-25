@@ -29,4 +29,4 @@ The application stores all records in a file and automatically reloads them when
 
 ## Developer
 
-Yiğit Arda Kıdıman / kdmn0
+Yiğit Arda Kıdıman / yigitardakidiman
